@@ -11,6 +11,10 @@ export default function About() {
             <img
               src={about.image}
               alt="Gisela Mottin sentada na poltrona do consultório"
+              width={960}
+              height={1280}
+              loading="lazy"
+              decoding="async"
               className="aspect-[4/5] w-full rounded-[2rem] object-cover object-[50%_20%] shadow-soft"
             />
             <div aria-hidden className="absolute -bottom-5 -left-5 -z-10 h-40 w-40 rounded-full bg-coral-soft" />

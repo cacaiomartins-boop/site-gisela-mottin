@@ -43,6 +43,10 @@ export default function Neuro() {
           <img
             src={neuro.image}
             alt="Gisela Mottin analisando um instrumento de avaliação neuropsicológica"
+            width={960}
+            height={1280}
+            loading="lazy"
+            decoding="async"
             className="relative aspect-[4/5] w-full rounded-[2rem] object-cover object-[50%_25%]"
           />
         </Reveal>

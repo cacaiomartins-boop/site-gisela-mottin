@@ -14,11 +14,20 @@ export function navigate(to: string) {
   window.dispatchEvent(new Event("app:navigate"));
 }
 
+// Usado só na geração do HTML (build), onde não existe `window`.
+let serverPath = "/";
+export function setServerLocation(path: string) {
+  serverPath = path;
+}
+
 export function useLocation() {
-  const read = () => ({
-    path: window.location.pathname.replace(/\/+$/, "") || "/",
-    hash: window.location.hash,
-  });
+  const read = () =>
+    typeof window === "undefined"
+      ? { path: serverPath, hash: "" }
+      : {
+          path: window.location.pathname.replace(/\/+$/, "") || "/",
+          hash: window.location.hash,
+        };
   const [loc, setLoc] = useState(read);
 
   useEffect(() => {

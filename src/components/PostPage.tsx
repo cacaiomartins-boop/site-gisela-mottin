@@ -49,19 +49,21 @@ function Body({ text }: { text: string }) {
   );
 }
 
+export function NotFound() {
+  return (
+    <section className="px-5 pb-28 pt-40 text-center sm:px-8">
+      <img src="/img/logo-mark-200.webp" alt="" width={200} height={209} className="mx-auto h-20 w-auto" />
+      <h1 className="mt-8 font-display text-4xl font-medium">{t.notFoundTitle}</h1>
+      <p className="mx-auto mt-4 max-w-md font-light text-ink/80">{t.notFoundText}</p>
+      <Link to="/publicacoes" className="btn btn-primary mt-8">{t.back}</Link>
+    </section>
+  );
+}
+
 export default function PostPage({ slug }: { slug: string }) {
   const post = posts.find((p) => p.slug === slug);
 
-  if (!post) {
-    return (
-      <section className="px-5 pb-28 pt-40 text-center sm:px-8">
-        <img src="/img/logo-mark.png" alt="" className="mx-auto h-20 w-auto" />
-        <h1 className="mt-8 font-display text-4xl font-medium">{t.notFoundTitle}</h1>
-        <p className="mx-auto mt-4 max-w-md font-light text-ink/80">{t.notFoundText}</p>
-        <Link to="/publicacoes" className="btn btn-primary mt-8">{t.back}</Link>
-      </section>
-    );
-  }
+  if (!post) return <NotFound />;
 
   const others = posts
     .filter((p) => p.slug !== post.slug)
@@ -107,7 +109,7 @@ export default function PostPage({ slug }: { slug: string }) {
         <Body text={post.body} />
 
         <div className="mt-16 flex flex-col items-start gap-6 rounded-[2rem] bg-white p-7 shadow-soft sm:flex-row sm:items-center sm:p-9">
-          <img src={t.authorImage} alt={clinic.name} className="h-24 w-24 flex-none rounded-full object-cover object-[50%_20%]" />
+          <img src={t.authorImage} alt={clinic.name} width={960} height={1280} loading="lazy" className="h-24 w-24 flex-none rounded-full object-cover object-[50%_20%]" />
           <div>
             <p className="font-display text-2xl font-medium text-petrol">{clinic.name}</p>
             <p className="text-sm text-slate2">{t.authorNote} · {clinic.crp}</p>
@@ -120,7 +122,7 @@ export default function PostPage({ slug }: { slug: string }) {
 
       {others.length > 0 && (
         <div className="mx-auto mt-20 max-w-5xl px-5 sm:px-8">
-          <h3 className="font-display text-3xl font-medium">Continue lendo</h3>
+          <h2 className="font-display text-3xl font-medium">Continue lendo</h2>
           <ul className="mt-6 grid gap-4 sm:grid-cols-2">
             {others.map((o) => (
               <li key={o.slug}>

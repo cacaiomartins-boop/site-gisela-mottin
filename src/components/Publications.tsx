@@ -33,7 +33,7 @@ function Card({ post, index }: { post: Post; index: number }) {
             />
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-sage-soft via-paper to-coral-soft">
-              <img src="/img/logo-mark.png" alt="" className="h-20 w-auto opacity-90" />
+              <img src="/img/logo-mark-200.webp" alt="" width={200} height={209} className="h-20 w-auto opacity-90" />
             </div>
           )}
         </div>
@@ -42,7 +42,7 @@ function Card({ post, index }: { post: Post; index: number }) {
             <span>{post.category}</span>
             <span className="text-slate2/70 normal-case tracking-normal">{formatDate(post.date)}</span>
           </p>
-          <h3 className="mt-3 font-display text-[1.7rem] font-medium leading-tight">{post.title}</h3>
+          <h2 className="mt-3 font-display text-[1.7rem] font-medium leading-tight">{post.title}</h2>
           <p className="mt-3 flex-1 leading-relaxed text-ink/75">{post.excerpt}</p>
           <span className="mt-6 inline-flex items-center gap-2 text-[0.92rem] font-medium text-petrol group-hover:text-coral-deep">
             {t.readMore} <ArrowIcon className="h-4 w-4 transition group-hover:translate-x-1" />
@@ -94,7 +94,7 @@ export default function Publications() {
                 <div aria-hidden className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-sage-soft" />
                 <div aria-hidden className="absolute -bottom-20 -left-12 h-56 w-56 rounded-full bg-coral-soft/70" />
                 <div className="relative">
-                  <img src="/img/logo-mark.png" alt="" className="mx-auto h-24 w-auto" />
+                  <img src="/img/logo-mark-200.webp" alt="" width={200} height={209} className="mx-auto h-24 w-auto" />
                   <p className="eyebrow mt-8 justify-center">{t.emptyEyebrow}</p>
                   <h2 className="font-display text-3xl font-medium leading-tight sm:text-4xl">{t.emptyTitle}</h2>
                   <p className="mx-auto mt-5 max-w-xl text-lg font-light leading-relaxed text-ink/80">{t.emptyText}</p>
@@ -139,7 +139,7 @@ export default function Publications() {
           )}
 
           <Reveal className="mx-auto mt-20 flex max-w-3xl flex-col items-center gap-5 text-center">
-            <h3 className="font-display text-3xl font-medium">{t.ctaTitle}</h3>
+            <h2 className="font-display text-3xl font-medium">{t.ctaTitle}</h2>
             <p className="font-light text-ink/80">{t.ctaText}</p>
             <a href={clinic.whatsappLink} target="_blank" rel="noreferrer" className="btn btn-primary">
               <WhatsAppIcon className="h-5 w-5" /> Agendar pelo WhatsApp

@@ -37,7 +37,10 @@ export default function Gallery() {
                 <img
                   src={g.src}
                   alt={g.alt}
+                  width={g.width}
+                  height={g.height}
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover object-[50%_20%] transition duration-700 group-hover:scale-105"
                 />
                 <span className="absolute inset-0 bg-petrol/0 transition group-hover:bg-petrol/15" />
@@ -60,6 +63,8 @@ export default function Gallery() {
           <img
             src={gallery.items[active].src}
             alt={gallery.items[active].alt}
+            width={gallery.items[active].width}
+            height={gallery.items[active].height}
             className="max-h-[88vh] max-w-full rounded-xl object-contain"
             onClick={(e) => e.stopPropagation()}
           />

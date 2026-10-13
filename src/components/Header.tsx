@@ -5,8 +5,8 @@ import { CloseIcon, MenuIcon } from "./Icons";
 
 export function Brand({ light = false }: { light?: boolean }) {
   return (
-    <Link to="/" className="flex items-center gap-3" ariaLabel={`${clinic.name} - início`}>
-      <img src="/img/logo-mark.png" alt="" className="h-11 w-auto" />
+    <Link to="/" className="flex items-center gap-3">
+      <img src="/img/logo-mark-200.webp" alt="" width={200} height={209} className="h-11 w-auto" />
       <span className="leading-none">
         <span
           className={`block font-display text-[1.35rem] font-semibold uppercase tracking-[0.14em] ${

@@ -48,11 +48,17 @@ export default function Hero() {
             <div aria-hidden className="absolute -left-5 top-8 h-full w-full rounded-t-[999px] rounded-b-[2rem] border border-coral/60" />
             <img
               src={hero.image}
+              srcSet={`${hero.imageSmall} 640w, ${hero.image} 960w`}
+              sizes="(max-width: 480px) calc(100vw - 2.5rem), 26rem"
               alt="Gisela Mottin em seu consultório, escrevendo em um caderno"
+              width={960}
+              height={1280}
+              decoding="async"
+              {...{ fetchpriority: "high" }}
               className="relative h-full w-full rounded-t-[999px] rounded-b-[2rem] object-cover object-[50%_20%] shadow-soft"
             />
             <div className="absolute -bottom-6 -right-2 flex items-center gap-3 rounded-2xl bg-white/95 px-5 py-4 shadow-soft backdrop-blur sm:-right-8">
-              <img src="/img/logo-mark.png" alt="" className="h-10 w-auto" />
+              <img src="/img/logo-mark-200.webp" alt="" width={200} height={209} className="h-10 w-auto" />
               <div className="leading-tight">
                 <p className="font-display text-lg font-semibold text-petrol">{clinic.name}</p>
                 <p className="text-xs text-slate2">Psicóloga, Psicanalista e Neuropsicóloga · {clinic.crp}</p>

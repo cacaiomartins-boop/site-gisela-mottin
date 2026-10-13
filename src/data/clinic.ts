@@ -68,7 +68,7 @@ export const publications = {
   notFoundTitle: "Texto não encontrado",
   notFoundText: "Esse texto pode ter sido removido ou o endereço está incorreto.",
   authorNote: "Psicóloga, com ênfase em psicanálise e Avaliação Neuropsicológica",
-  authorImage: "/img/gisela-poltrona.jpg",
+  authorImage: "/img/gisela-poltrona.webp",
   ctaTitle: "Quer conversar sobre isso?",
   ctaText: "Agende uma consulta e conte com um espaço de escuta e acolhimento.",
 };
@@ -78,7 +78,8 @@ export const hero = {
   title: "Uma escuta sem julgamento para",
   titleAccent: "cuidar de você",
   text: "Psicoterapia individual e avaliação neuropsicológica em Porto Alegre, com acolhimento, ética e profundidade, presencialmente ou online.",
-  image: "/img/gisela-mesa.jpg",
+  image: "/img/gisela-mesa.webp",
+  imageSmall: "/img/gisela-mesa-640.webp",
   chips: ["Adolescentes, adultos e idosos", "Presencial e online", clinic.crp],
 };
 
@@ -90,7 +91,7 @@ export const about = {
     "Atende adolescentes, adultos e idosos em psicoterapia individual, acompanhando temas como ansiedade, depressão, luto, crises existenciais e dificuldades nos relacionamentos.",
     "Com formação em neuropsicologia e neurociências, também realiza avaliações e reabilitação cognitiva, unindo a sensibilidade da clínica psicanalítica ao rigor da avaliação.",
   ],
-  image: "/img/gisela-poltrona.jpg",
+  image: "/img/gisela-poltrona.webp",
   stats: [
     { value: "+10", label: "anos de clínica psicanalítica" },
     { value: "12+", label: "atendimento a partir dos 12 anos" },
@@ -182,7 +183,7 @@ export const neuro = {
     "Reabilitação neuropsicológica e estimulação cognitiva",
     "Devolutiva clara, em linguagem acessível",
   ],
-  image: "/img/gisela-avaliacao.jpg",
+  image: "/img/gisela-avaliacao.webp",
 };
 
 export const howItWorks = {
@@ -217,12 +218,12 @@ export const gallery = {
   title: "Um ambiente pensado para você se sentir à vontade",
   text: "Acolhedor, silencioso e com a identidade de cuidado que a logo representa.",
   items: [
-    { src: "/img/placa-logo.jpg", alt: "Logo Gisela Mottin Psicoterapia iluminada em painel de madeira", span: "md:row-span-2" },
-    { src: "/img/sala-1.jpg", alt: "Sala de atendimento com poltrona, sofá e quadros de árvores", span: "" },
-    { src: "/img/placa-planta.jpg", alt: "Recepção do consultório com a logo e uma planta", span: "md:row-span-2" },
-    { src: "/img/sala-2.jpg", alt: "Sala de atendimento com sofá e mesa lateral", span: "" },
-    { src: "/img/gisela-placa.jpg", alt: "Gisela ao lado da logo do consultório", span: "col-span-2" },
-    { src: "/img/gisela-leitura.jpg", alt: "Gisela lendo na poltrona do consultório", span: "col-span-2 lg:col-span-1" },
+    { src: "/img/placa-logo.webp", width: 710, height: 970, alt: "Logo Gisela Mottin Psicoterapia iluminada em painel de madeira", span: "md:row-span-2" },
+    { src: "/img/sala-1.webp", width: 1280, height: 960, alt: "Sala de atendimento com poltrona, sofá e quadros de árvores", span: "" },
+    { src: "/img/placa-planta.webp", width: 576, height: 1024, alt: "Recepção do consultório com a logo e uma planta", span: "md:row-span-2" },
+    { src: "/img/sala-2.webp", width: 1280, height: 960, alt: "Sala de atendimento com sofá e mesa lateral", span: "" },
+    { src: "/img/gisela-placa.webp", width: 1280, height: 960, alt: "Gisela ao lado da logo do consultório", span: "col-span-2" },
+    { src: "/img/gisela-leitura.webp", width: 960, height: 1280, alt: "Gisela lendo na poltrona do consultório", span: "col-span-2 lg:col-span-1" },
   ],
 };
 

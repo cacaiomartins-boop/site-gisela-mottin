@@ -10,12 +10,9 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 import Publications from "./components/Publications";
-import PostPage from "./components/PostPage";
+import PostPage, { NotFound } from "./components/PostPage";
 import { useLocation } from "./router";
-import { posts } from "./data/posts";
-
-const SITE = "Gisela Mottin";
-const HOME_TITLE = "Gisela Mottin | Psicóloga e Psicanalista em Porto Alegre";
+import { applySeo, getSeo, resolveRoute } from "./seo";
 
 function Home() {
   return (
@@ -46,22 +43,16 @@ export default function App() {
     window.scrollTo(0, 0);
   }, [path, hash]);
 
+  const route = resolveRoute(path);
   let page = <Home />;
-  let title = HOME_TITLE;
 
-  if (path === "/publicacoes") {
-    page = <Publications />;
-    title = `Publicações | ${SITE}`;
-  } else if (path.startsWith("/publicacoes/")) {
-    const slug = decodeURIComponent(path.slice("/publicacoes/".length));
-    const post = posts.find((p) => p.slug === slug);
-    page = <PostPage slug={slug} />;
-    title = post ? `${post.title} | ${SITE}` : `Texto não encontrado | ${SITE}`;
-  }
+  if (route.kind === "list") page = <Publications />;
+  else if (route.kind === "post") page = <PostPage slug={route.post.slug} />;
+  else if (route.kind === "notfound") page = <NotFound />;
 
   useEffect(() => {
-    document.title = title;
-  }, [title]);
+    applySeo(getSeo(path));
+  }, [path]);
 
   return (
     <>
