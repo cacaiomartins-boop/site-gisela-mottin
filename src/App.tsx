@@ -4,6 +4,7 @@ import Hero from "./components/Hero";
 import About from "./components/About";
 import Services from "./components/Services";
 import Neuro from "./components/Neuro";
+import Couple from "./components/Couple";
 import Process from "./components/Process";
 import Gallery from "./components/Gallery";
 import Contact from "./components/Contact";
@@ -20,6 +21,7 @@ function Home() {
       <Hero />
       <About />
       <Services />
+      <Couple />
       <Neuro />
       <Process />
       <Gallery />

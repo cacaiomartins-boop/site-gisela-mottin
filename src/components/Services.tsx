@@ -23,6 +23,14 @@ export default function Services() {
                 </span>
                 <h3 className="mt-6 font-display text-2xl font-medium leading-tight">{s.title}</h3>
                 <p className="mt-3 leading-relaxed text-ink/75">{s.text}</p>
+                {"href" in s && s.href && (
+                  <a
+                    href={s.href}
+                    className="mt-5 inline-flex items-center gap-1 text-[0.92rem] font-medium text-coral-deep transition hover:text-petrol"
+                  >
+                    Saiba mais <span aria-hidden>→</span>
+                  </a>
+                )}
               </article>
             </Reveal>
           ))}

@@ -46,6 +46,7 @@ export const clinic = {
 export const nav = [
   { label: "Sobre", href: "/#sobre" },
   { label: "Atuação", href: "/#atuacao" },
+  { label: "Terapia de Casal", href: "/#terapia-de-casal" },
   { label: "Neuropsicologia", href: "/#neuropsicologia" },
   { label: "Consultório", href: "/#consultorio" },
   { label: "Publicações", href: "/publicacoes" },
@@ -133,6 +134,7 @@ export const services = {
       icon: "heart",
       title: "Terapia de Casal",
       text: "Um espaço de escuta e diálogo para que o casal possa compreender melhor sua dinâmica, reconhecer dificuldades e rever padrões de relacionamento. O trabalho terapêutico busca favorecer uma comunicação mais clara, a elaboração de conflitos e a construção de novas possibilidades para a relação.",
+      href: "/#terapia-de-casal",
     },
     {
       icon: "leaf",
@@ -171,6 +173,36 @@ export const services = {
     "Bullying",
     "Dependência tecnológica",
   ],
+};
+
+export const couple = {
+  eyebrow: "Terapia de Casal",
+  title: "Compreender o vínculo para cuidar da relação",
+  intro: [
+    "A terapia de casal trabalha a dinâmica do relacionamento, buscando compreender os conflitos, as necessidades emocionais de cada parceiro e os padrões de comportamento que interferem na qualidade do vínculo afetivo.",
+    "É um espaço de escuta, reflexão e elaboração, no qual ambos podem expressar seus sentimentos, angústias, expectativas e insatisfações, sem julgamentos.",
+  ],
+  topicsTitle: "O que é trabalhado na terapia de casal?",
+  topics: [
+    { title: "Comunicação", text: "desenvolver uma comunicação mais clara, respeitosa e empática." },
+    { title: "Resolução de conflitos", text: "compreender as origens das discussões recorrentes e construir novas formas de lidar com as divergências." },
+    { title: "Vínculo afetivo", text: "fortalecer a conexão emocional, o companheirismo e a intimidade." },
+    { title: "Confiança", text: "trabalhar questões relacionadas ao ciúme, à insegurança, à infidelidade e à quebra de confiança." },
+    { title: "Individualidade", text: "respeitar as necessidades, os desejos e os limites de cada parceiro." },
+    { title: "Sexualidade", text: "compreender dificuldades relacionadas ao desejo, à intimidade e à satisfação sexual." },
+    { title: "Expectativas e projetos de vida", text: "alinhar expectativas, responsabilidades e planos para o futuro." },
+    { title: "Histórias familiares", text: "compreender como as experiências da infância e os modelos de relacionamento familiares influenciam a relação atual." },
+    { title: "Padrões inconscientes", text: "identificar repetições, projeções, mecanismos de defesa e conflitos emocionais que se manifestam na relação." },
+    { title: "Crises e transições", text: "auxiliar o casal a atravessar mudanças, perdas, dificuldades financeiras, parentalidade, envelhecimento e outras etapas da vida." },
+  ],
+  deep: [
+    "A terapia de casal não se limita à resolução dos conflitos manifestos, mas busca compreender os aspectos inconscientes que sustentam a dinâmica conjugal. Investiga o significado que cada parceiro atribui ao outro, as expectativas depositadas na relação e as experiências emocionais anteriores que repercutem no vínculo atual.",
+    "O trabalho terapêutico favorece a diferenciação entre aquilo que pertence à história individual de cada parceiro e aquilo que é construído na relação.",
+    "O objetivo da terapia de casal não é determinar quem está certo ou errado, tampouco manter o casal unido a qualquer custo, mas promover uma relação mais consciente, saudável e satisfatória, possibilitando escolhas mais maduras e respeitosas, seja pela continuidade do relacionamento ou pela elaboração de uma separação.",
+  ],
+  preventive:
+    "A terapia de casal também pode ser preventiva, não sendo necessário esperar que o relacionamento esteja em crise para buscar acompanhamento psicológico.",
+  cta: "Agendar uma conversa",
 };
 
 export const neuro = {
