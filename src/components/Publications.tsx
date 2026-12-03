@@ -31,6 +31,14 @@ function Card({ post, index }: { post: Post; index: number }) {
               loading="lazy"
               className="h-full w-full object-cover object-[50%_25%] transition duration-700 group-hover:scale-105"
             />
+          ) : post.figure ? (
+            <img
+              src={post.figure.src}
+              alt={post.figure.alt}
+              loading="lazy"
+              className="h-full w-full object-contain transition duration-700 group-hover:scale-105"
+              style={{ backgroundColor: post.figure.bg }}
+            />
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-sage-soft via-paper to-coral-soft">
               <img src="/img/logo-mark-200.webp" alt="" width={200} height={209} className="h-20 w-auto opacity-90" />

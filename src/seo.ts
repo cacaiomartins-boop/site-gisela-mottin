@@ -96,7 +96,9 @@ export function getSeo(path: string): Seo {
     const canonical = `${SITE_URL}/publicacoes/${post.slug}`;
     const image: SeoImage = post.cover
       ? { url: absolute(post.cover), alt: post.coverAlt ?? post.title }
-      : DEFAULT_IMAGE;
+      : post.figure
+        ? { url: absolute(post.figure.src), alt: post.figure.alt }
+        : DEFAULT_IMAGE;
     return {
       title: `${post.title} | ${SITE}`,
       description: post.excerpt,

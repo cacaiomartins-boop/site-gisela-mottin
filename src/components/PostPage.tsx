@@ -34,6 +34,31 @@ function Body({ text }: { text: string }) {
               ))}
             </ul>
           );
+        if (b.split("\n").every((l) => /^\d+\.\s/.test(l.trim())))
+          return (
+            <ol key={i} className="space-y-4">
+              {b.split("\n").map((l, j) => {
+                const text = l.trim().replace(/^\d+\.\s/, "");
+                const k = text.indexOf(": ");
+                return (
+                  <li key={j} className="flex gap-4">
+                    <span className="mt-0.5 flex h-8 w-8 flex-none items-center justify-center rounded-full border border-coral font-display text-lg text-coral-deep">
+                      {j + 1}
+                    </span>
+                    <span>
+                      {k > 0 ? (
+                        <>
+                          <strong className="font-medium text-petrol">{text.slice(0, k)}:</strong> {text.slice(k + 2)}
+                        </>
+                      ) : (
+                        text
+                      )}
+                    </span>
+                  </li>
+                );
+              })}
+            </ol>
+          );
         return (
           <p key={i}>
             {b.split("\n").map((l, j, arr) => (
@@ -102,6 +127,24 @@ export default function PostPage({ slug }: { slug: string }) {
             alt={post.coverAlt ?? ""}
             className="aspect-[16/9] w-full rounded-[2rem] object-cover object-[50%_25%] shadow-soft"
           />
+        </Reveal>
+      )}
+
+      {post.figure && (
+        <Reveal className="mx-auto mt-10 max-w-2xl px-5 sm:px-8">
+          <figure>
+            <img
+              src={post.figure.src}
+              alt={post.figure.alt}
+              width={post.figure.width}
+              height={post.figure.height}
+              className="h-auto w-full rounded-[2rem] shadow-soft"
+              style={{ backgroundColor: post.figure.bg }}
+            />
+            {post.figure.credit && (
+              <figcaption className="mt-3 text-center text-sm text-slate2">{post.figure.credit}</figcaption>
+            )}
+          </figure>
         </Reveal>
       )}
 

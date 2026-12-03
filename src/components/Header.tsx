@@ -49,23 +49,23 @@ export default function Header() {
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8">
         <Brand />
 
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Principal">
+        <nav className="hidden items-center gap-6 xl:flex" aria-label="Principal">
           {nav.map((i) => (
             <Link
               key={i.href}
               to={i.href}
-              className="text-[0.92rem] text-ink/80 transition hover:text-coral-deep"
+              className="whitespace-nowrap text-[0.92rem] text-ink/80 transition hover:text-coral-deep"
             >
               {i.label}
             </Link>
           ))}
-          <a href={clinic.whatsappLink} target="_blank" rel="noreferrer" className="btn btn-primary !px-6 !py-2.5">
+          <a href={clinic.whatsappLink} target="_blank" rel="noreferrer" className="btn btn-primary whitespace-nowrap !px-6 !py-2.5">
             Agendar consulta
           </a>
         </nav>
 
         <button
-          className="rounded-full p-2 text-petrol lg:hidden"
+          className="rounded-full p-2 text-petrol xl:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? "Fechar menu" : "Abrir menu"}
           aria-expanded={open}
@@ -75,7 +75,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-petrol/10 bg-paper px-5 pb-6 pt-2 lg:hidden" aria-label="Mobile">
+        <nav className="border-t border-petrol/10 bg-paper px-5 pb-6 pt-2 xl:hidden" aria-label="Mobile">
           {nav.map((i) => (
             <Link
               key={i.href}
